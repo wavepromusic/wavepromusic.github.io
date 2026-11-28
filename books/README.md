@@ -1,6 +1,6 @@
 # Catálogo editorial Wave Read
 
-`catalog.json` contém quatro títulos de Machado de Assis com links diretos para o site Livros Domínio Público. A disponibilidade de cada arquivo e as condições da fonte para uso em outro aplicativo devem ser revistas periodicamente.
+`catalog.json` contém títulos de Machado de Assis com links diretos para o site Livros Domínio Público. A disponibilidade de cada arquivo e as condições da fonte para uso em outro aplicativo devem ser revistas periodicamente.
 
 `curadoria.html` e `curadoria.js` preparam registros no navegador e exportam um JSON depois de importar o catálogo atual. Os rascunhos ficam no armazenamento local do navegador; essa ferramenta não transfere os EPUBs nem publica alterações. Ela só confere a assinatura ZIP e o hash do arquivo escolhido: ainda é necessário abrir o EPUB no Readium e revisar a edição e seus direitos.
 

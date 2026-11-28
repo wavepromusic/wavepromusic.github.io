@@ -44,6 +44,72 @@
       "size": 1163078,
       "sha256": "c977222a480793a4b72603b5a6d54cf4c563023fc42252c355c19e739b52fac2",
       "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-quincas-borba",
+      "title": "Quincas Borba",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/quincas-borba.epub",
+      "size": 1194256,
+      "sha256": "0ea6df3636487add9880688d3125b2d4b25dacc9e75a483042fff5135d3904f6",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-a-cartomante",
+      "title": "A Cartomante",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/a-cartomante.epub",
+      "size": 1179676,
+      "sha256": "2254417d2c67f37d9af9b508bad6aa64c27cbc631cd0aed77f326baba4ac51f7",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-helena",
+      "title": "Helena",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/helena.epub",
+      "size": 1328455,
+      "sha256": "548c2d7539aa6cc327a22ab73f3837e0f1850217ba19dd0c0deb303f2b8e2eeb",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-papeis-avulsos",
+      "title": "Papéis Avulsos",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/papeis-avulsos.epub",
+      "size": 1053734,
+      "sha256": "6ebfe071a650c0a2dd5ed3e00adcb199c5d009a7a7914193875fdb1cd4f69401",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-a-causa-secreta",
+      "title": "A Causa Secreta",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/a-causa-secreta.epub",
+      "size": 1339382,
+      "sha256": "fd8f7e7e57aba8a6f2a4e31cd96b20b96e36cbcdda0f3fe6ac9038dda63c9c75",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-conto-de-escola",
+      "title": "Conto de Escola",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/conto-de-escola.epub",
+      "size": 1178043,
+      "sha256": "4a75febcba3daa0074776abf840651e6c835eb201709b7e91cb0344f56d882ff",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
     }
   ]
 }
