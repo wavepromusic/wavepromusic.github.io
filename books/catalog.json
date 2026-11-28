@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "machado-a-mao-e-a-luva",
+      "title": "A Mão e a Luva",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/a-mao-e-a-luva.epub",
+      "size": 953725,
+      "sha256": "b2fcc18b1e64588af0cbfe9ba6affabbffb119977c51deb8c8b7d678ee5d22c0",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-dom-casmurro",
+      "title": "Dom Casmurro",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/dom-casmurro.epub",
+      "size": 1132678,
+      "sha256": "c5158a47c239c92093a836bf6d0adf094eeb91e091b70742b6ccb94a51ca2f8a",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-o-alienista",
+      "title": "O Alienista",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/o-alienista.epub",
+      "size": 1219718,
+      "sha256": "0824d4ae2144a7637077cf69970c39c74e408ba02eecfe0b5d15eb3516662281",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    },
+    {
+      "id": "machado-memorias-postumas",
+      "title": "Memórias Póstumas de Brás Cubas",
+      "author": "Machado de Assis",
+      "language": "pt-BR",
+      "format": "epub",
+      "url": "https://files.livrosdominiopublico.com.br/livros/pt/machado-de-assis/memorias-postumas-de-bras-cubas.epub",
+      "size": 1163078,
+      "sha256": "c977222a480793a4b72603b5a6d54cf4c563023fc42252c355c19e739b52fac2",
+      "rights": "Texto em domínio público; edição, capa e projeto gráfico de Livros Domínio Público."
+    }
+  ]
+}

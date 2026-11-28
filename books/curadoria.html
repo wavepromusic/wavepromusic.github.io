@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Curadoria de livros · Wave Read</title>
+  <style>
+    :root{color-scheme:light;--ink:#29231f;--muted:#685e55;--brand:#6b4934;--paper:#faf7f1;--line:#ddd1c3}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:24px 16px 64px}header{background:#382c26;color:#fff;border-radius:20px;padding:28px;margin-bottom:20px}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(1.7rem,5vw,2.5rem)}header p{color:#eadbcd;max-width:65ch}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}label{display:block;font-weight:600}input,textarea,select{font:inherit;display:block;width:100%;padding:10px;margin-top:5px;border:1px solid #aa9d90;border-radius:9px;background:#fff;color:var(--ink)}textarea{min-height:80px}button{font:inherit;font-weight:650;border:0;border-radius:9px;padding:11px 16px;background:var(--brand);color:white;cursor:pointer}button.secondary{background:#eee8df;color:var(--ink)}button:disabled{opacity:.55;cursor:not-allowed}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.muted{color:var(--muted);font-size:.9rem}.notice{padding:12px;border-left:4px solid #b97835;background:#fff6e9;border-radius:4px;margin:12px 0}.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-top:12px}.check input{width:auto;margin-top:5px}.entry{border-top:1px solid var(--line);padding:16px 0;overflow-wrap:anywhere}.entry h3{margin:0 0 5px}.pill{display:inline-block;background:#eee6db;border-radius:99px;padding:2px 9px;font-size:.8rem}.entry p{margin:6px 0}.danger{color:#8a2a24}.status{min-height:1.5em;margin-top:10px}code{overflow-wrap:anywhere}
+  </style>
+</head>
+<body><main>
+  <header><p>WAVE READ · FERRAMENTA EDITORIAL</p><h1>Curadoria de livros</h1><p>Revise cada edição e prepare o catálogo que o aplicativo poderá consultar.</p></header>
+  <div class="notice"><strong>Rascunho local.</strong> Esta página não publica arquivos nem envia o catálogo ao site. Os dados ficam neste navegador; faça uma cópia exportada para não perdê-los. Cada edição exige revisão dos direitos e da fonte.</div>
+  <section class="panel"><h2>Adicionar candidato</h2><p class="muted">Selecione o EPUB para calcular tamanho e SHA-256. O arquivo permanece no computador.</p>
+    <form id="form"><div class="grid">
+      <label>Identificador<input id="id" required maxlength="80" pattern="[a-zA-Z0-9_-]+" placeholder="ex.: machado-dom-casmurro"></label>
+      <label>Título<input id="title" required maxlength="200"></label>
+      <label>Autor e tradutor, se houver<input id="author" required maxlength="200"></label>
+      <label>Idioma<input id="language" required maxlength="60" placeholder="Português"></label>
+      <label>Fonte da edição (HTTPS)<input id="source" type="url" required placeholder="https://..."></label>
+      <label>Licença e atribuição para o leitor<input id="rights" required maxlength="400" placeholder="Licença, autoria e créditos"></label>
+      <label>EPUB revisado<input id="file" type="file" accept=".epub,application/epub+zip" required></label>
+    </div><label style="margin-top:14px">Observações da revisão<textarea id="notes" required placeholder="Origem, tradução, capa e condições de hospedagem"></textarea></label>
+    <label class="check"><input id="checked" type="checkbox" required><span>Conferi a edição, a licença, os créditos e a permissão para hospedar e distribuir este arquivo.</span></label>
+    <div class="actions"><button type="submit">Adicionar à revisão</button></div><p id="formStatus" class="status" role="status"></p></form>
+  </section>
+  <section class="panel"><h2>Livros revisados neste navegador</h2><p class="muted">A lista é local. Para preservar obras já aprovadas, importe o catálogo atual antes de exportar. O EPUB deve ser colocado no site separadamente, com o nome indicado.</p><label>Catálogo atual (catalog.json)<input id="baseline" type="file" accept=".json,application/json"></label><p id="baselineStatus" class="status muted" role="status">Importe o catálogo atual, inclusive se estiver vazio.</p><div id="list"></div><p id="empty" class="muted">Nenhum livro novo foi registrado ainda.</p><div class="actions"><button id="export" type="button" disabled>Exportar catálogo JSON</button></div><p id="exportStatus" class="status" role="status"></p></section>
+  <section class="panel"><h2>Antes de publicar</h2><p>Confira novamente os direitos, faça backup do catálogo publicado, coloque cada EPUB em <code>books/</code> com o nome indicado e valide os arquivos e seus hashes. A publicação é uma etapa separada.</p><p class="muted">O limite por EPUB é 30 MiB. A conferência local da assinatura ZIP e do hash não substitui a abertura do livro no Readium nem a revisão da licença.</p></section>
+</main><script src="curadoria.js" defer></script></body></html>
