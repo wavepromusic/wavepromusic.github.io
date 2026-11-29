@@ -1166,30 +1166,6 @@
       "category": "Outros"
     },
     {
-      "id": "fornecido-eb987052223be702752a",
-      "title": "A divina comedia inferno",
-      "author": "Autor não informado",
-      "language": "pt-BR",
-      "format": "pdf",
-      "url": "https://wavepromusic.github.io/books/obras/fornecidos/fornecido-eb987052223be702752a.pdf",
-      "size": 2758253,
-      "sha256": "eb987052223be702752acdffc6004b812a313dd185d3bf582f802c9a3ec6614c",
-      "rights": "Arquivo fornecido para o acervo; créditos e informações da edição estão no próprio documento.",
-      "category": "Outros"
-    },
-    {
-      "id": "fornecido-9a3797b0de0cfc7437ac",
-      "title": "A divina comedia purgatorio",
-      "author": "Autor não informado",
-      "language": "pt-BR",
-      "format": "pdf",
-      "url": "https://wavepromusic.github.io/books/obras/fornecidos/fornecido-9a3797b0de0cfc7437ac.pdf",
-      "size": 2970121,
-      "sha256": "9a3797b0de0cfc7437aca1a44699b072437af93431af50dc0388323c11ad628e",
-      "rights": "Arquivo fornecido para o acervo; créditos e informações da edição estão no próprio documento.",
-      "category": "Outros"
-    },
-    {
       "id": "fornecido-0ef90aed83b25c9ef628",
       "title": "A escrava isaura",
       "author": "Autor não informado",
@@ -1322,30 +1298,6 @@
       "category": "Outros"
     },
     {
-      "id": "fornecido-ad791239fe30757b00ab",
-      "title": "A volta ao mundo em oitenta dias",
-      "author": "Autor não informado",
-      "language": "pt-BR",
-      "format": "pdf",
-      "url": "https://wavepromusic.github.io/books/obras/fornecidos/fornecido-ad791239fe30757b00ab.pdf",
-      "size": 7073510,
-      "sha256": "ad791239fe30757b00abd85ea2fa5f931c02c41cce30678033fd22abd931ab9a",
-      "rights": "Arquivo fornecido para o acervo; créditos e informações da edição estão no próprio documento.",
-      "category": "Outros"
-    },
-    {
-      "id": "fornecido-5c6c51f956d0b4cfcd32",
-      "title": "Alice no pais das maravilhas ed bilingue",
-      "author": "Autor não informado",
-      "language": "pt-BR",
-      "format": "pdf",
-      "url": "https://wavepromusic.github.io/books/obras/fornecidos/fornecido-5c6c51f956d0b4cfcd32.pdf",
-      "size": 1818608,
-      "sha256": "5c6c51f956d0b4cfcd329d5362f2ab095d741b26882a235ca89fd2f0ecbda51a",
-      "rights": "Arquivo fornecido para o acervo; créditos e informações da edição estão no próprio documento.",
-      "category": "Outros"
-    },
-    {
       "id": "fornecido-8c88471ca7f54da588a6",
       "title": "Amizade em aristoteles",
       "author": "Autor não informado",
@@ -1390,18 +1342,6 @@
       "url": "https://wavepromusic.github.io/books/obras/fornecidos/fornecido-111f8ec1d1409d07abc0.pdf",
       "size": 861051,
       "sha256": "111f8ec1d1409d07abc0f2f05a859a346f9a2441741ffbee235b7fff6fc28b49",
-      "rights": "Arquivo fornecido para o acervo; créditos e informações da edição estão no próprio documento.",
-      "category": "Outros"
-    },
-    {
-      "id": "fornecido-826ffd2c62abc542d512",
-      "title": "Arte poetica",
-      "author": "Autor não informado",
-      "language": "pt-BR",
-      "format": "pdf",
-      "url": "https://wavepromusic.github.io/books/obras/fornecidos/fornecido-826ffd2c62abc542d512.pdf",
-      "size": 132630,
-      "sha256": "826ffd2c62abc542d512b87b7e542bb586d872ddc51aa39a5e501dd79c0066f9",
       "rights": "Arquivo fornecido para o acervo; créditos e informações da edição estão no próprio documento.",
       "category": "Outros"
     },
