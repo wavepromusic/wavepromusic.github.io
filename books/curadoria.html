@@ -13,7 +13,7 @@
 <body><main>
   <header><p>WAVE READ · FERRAMENTA EDITORIAL</p><h1>Curadoria de livros</h1><p>Revise cada edição e prepare o catálogo que o aplicativo poderá consultar.</p></header>
   <div class="notice"><strong>Rascunho local.</strong> Esta página não publica arquivos nem envia o catálogo ao site. Os dados ficam neste navegador; faça uma cópia exportada para não perdê-los. Cada edição exige revisão dos direitos e da fonte.</div>
-  <section class="panel"><h2>Adicionar candidato</h2><p class="muted">Selecione o EPUB para calcular tamanho e SHA-256. O arquivo permanece no computador.</p>
+  <section class="panel"><h2>Adicionar candidato</h2><p class="muted">Selecione um EPUB ou PDF para calcular tamanho e SHA-256. O arquivo permanece no computador.</p>
     <form id="form"><div class="grid">
       <label>Identificador<input id="id" required maxlength="80" pattern="[a-zA-Z0-9_-]+" placeholder="ex.: machado-dom-casmurro"></label>
       <label>Título<input id="title" required maxlength="200"></label>
@@ -21,11 +21,11 @@
       <label>Idioma<input id="language" required maxlength="60" placeholder="Português"></label>
       <label>Fonte da edição (HTTPS)<input id="source" type="url" required placeholder="https://..."></label>
       <label>Licença e atribuição para o leitor<input id="rights" required maxlength="400" placeholder="Licença, autoria e créditos"></label>
-      <label>EPUB revisado<input id="file" type="file" accept=".epub,application/epub+zip" required></label>
+      <label>Arquivo revisado<input id="file" type="file" accept=".epub,.pdf,application/epub+zip,application/pdf" required></label>
     </div><label style="margin-top:14px">Observações da revisão<textarea id="notes" required placeholder="Origem, tradução, capa e condições de hospedagem"></textarea></label>
     <label class="check"><input id="checked" type="checkbox" required><span>Conferi a edição, a licença, os créditos e a permissão para hospedar e distribuir este arquivo.</span></label>
     <div class="actions"><button type="submit">Adicionar à revisão</button></div><p id="formStatus" class="status" role="status"></p></form>
   </section>
-  <section class="panel"><h2>Livros revisados neste navegador</h2><p class="muted">A lista é local. Para preservar obras já aprovadas, importe o catálogo atual antes de exportar. O EPUB deve ser colocado no site separadamente, com o nome indicado.</p><label>Catálogo atual (catalog.json)<input id="baseline" type="file" accept=".json,application/json"></label><p id="baselineStatus" class="status muted" role="status">Importe o catálogo atual, inclusive se estiver vazio.</p><div id="list"></div><p id="empty" class="muted">Nenhum livro novo foi registrado ainda.</p><div class="actions"><button id="export" type="button" disabled>Exportar catálogo JSON</button></div><p id="exportStatus" class="status" role="status"></p></section>
-  <section class="panel"><h2>Antes de publicar</h2><p>Confira novamente os direitos, faça backup do catálogo publicado, coloque cada EPUB em <code>books/</code> com o nome indicado e valide os arquivos e seus hashes. A publicação é uma etapa separada.</p><p class="muted">O limite por EPUB é 30 MiB. A conferência local da assinatura ZIP e do hash não substitui a abertura do livro no Readium nem a revisão da licença.</p></section>
+  <section class="panel"><h2>Livros revisados neste navegador</h2><p class="muted">A lista é local. Importe o catálogo correspondente antes de exportar. Arquivos novos devem ser colocados no site separadamente.</p><label>Catálogo atual (versão 1 ou 2)<input id="baseline" type="file" accept=".json,application/json"></label><p id="baselineStatus" class="status muted" role="status">Importe o catálogo atual, inclusive se estiver vazio.</p><div id="list"></div><p id="empty" class="muted">Nenhum livro novo foi registrado ainda.</p><div class="actions"><button id="export" type="button" disabled>Exportar catálogo JSON</button></div><p id="exportStatus" class="status" role="status"></p></section>
+  <section class="panel"><h2>Antes de publicar</h2><p>Confira os direitos, faça backup do catálogo publicado, coloque cada arquivo em <code>books/</code> com o nome indicado e valide os hashes. A publicação é uma etapa separada.</p><p class="muted">O limite por arquivo é 30 MiB. A conferência da assinatura e do hash não substitui a abertura no Readium nem a revisão da licença. PDFs exigem o catálogo versão 2.</p></section>
 </main><script src="curadoria.js" defer></script></body></html>

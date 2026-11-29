@@ -12,6 +12,10 @@ Os quatro arquivos externos não possuem cópia no Wave. Uma atualização no se
 
 Antes de publicar, execute `python books/validar_catalogo.py` na raiz do repositório do site. A verificação consulta os arquivos remotos e confere esquema, URLs, tamanho, hash e estrutura ZIP básica; ela não comprova direitos nem substitui a abertura do EPUB no aparelho.
 
+O `catalog-v2.json` publicado é separado do `catalog.json` anterior e aceita PDF e EPUB para a versão nova do app; em 29/11/2026 contém 143 títulos. Execute `python books/validar_catalogo.py catalog-v2.json` para verificá-lo. A verificação de PDF confere a assinatura e o hash, não a renderização nem os direitos da edição. Não insira PDFs ou URLs adicionais no catálogo versão 1, pois isso quebra o carregamento nas instalações antigas.
+
+O campo opcional `category` organiza a busca no aplicativo; a ausência é exibida como “Outros”. Use categorias editoriais conferidas e mantenha as entradas existentes ao atualizar a lista.
+
 A curadoria e o validador rejeitam duplicatas por ID, arquivo (SHA-256), URL e combinação normalizada de título, autor e idioma. Títulos iguais de autores diferentes ou em idiomas diferentes não são automaticamente considerados duplicados. Edições distintas da mesma obra no mesmo idioma devem passar por decisão editorial antes de serem incluídas.
 
 Após publicação autorizada, confira o endereço final do JSON e dos EPUBs. Uma alteração no site não atualiza automaticamente a versão do aplicativo já instalada: é necessária uma versão do app que contenha a tela e o suporte ao catálogo.
