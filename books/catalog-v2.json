@@ -192,6 +192,18 @@
       "sha256": "9d4f4298caea9aa96797bb2e7c4d3492a355589eef7e67a7c87c6a48bd691a2e",
       "rights": "Obra em domínio público; arquivo disponibilizado por Livros Domínio Público.",
       "category": "Romance"
+    },
+    {
+      "id": "carta-pero-vaz-de-caminha",
+      "title": "A Carta de Pero Vaz de Caminha",
+      "author": "Pero Vaz de Caminha",
+      "language": "pt-BR",
+      "format": "pdf",
+      "url": "https://wavepromusic.github.io/books/obras/carta-pero-vaz-de-caminha.pdf",
+      "size": 39940,
+      "sha256": "f0b019fa643d9ff10a5b1a97882d29c69e6d9d516e9204b5ebb2f6fce5ac20e4",
+      "rights": "Fonte indicada no documento: Ministério da Cultura / Fundação Biblioteca Nacional.",
+      "category": "História"
     }
   ]
 }
