@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cosmic_rotation",
+      "title": "Rotação cósmica",
+      "bundled": true,
+      "preview": "cosmic_rotation.webp",
+      "size": 794367,
+      "sha256": "b42b4f4797b4bfa5b179f0b5c7d3dcc55790440894c8482bdeead80cddae1786"
+    },
+    {
+      "id": "abstract_blue_smoke",
+      "title": "Fumaça azul",
+      "bundled": true,
+      "preview": "abstract_blue_smoke.webp",
+      "size": 1023735,
+      "sha256": "c29b45ac74befe1452c79f6f3705976fba55c525f5eb7b7c176b724df79c286b"
+    },
+    {
+      "id": "jazzy_cat",
+      "title": "Gato musical",
+      "bundled": true,
+      "preview": "jazzy_cat.webp",
+      "size": 1113418,
+      "sha256": "ba645fefa144d9ec7096e3563d5bd097ba9abe7d8cd5bac3a896e8580606cf7d"
+    },
+    {
+      "id": "silver_surfer_cosmic_void",
+      "title": "Vazio cósmico",
+      "bundled": true,
+      "preview": "silver_surfer_cosmic_void.webp",
+      "size": 1688047,
+      "sha256": "10ea2ee32aaad0d81856cc2a2f342d9964c97a330169c782dd1478b85af0ac0c"
+    },
+    {
+      "id": "blue_dragon_logo",
+      "title": "Dragão azul",
+      "bundled": false,
+      "preview": "blue_dragon_logo.webp",
+      "size": 1710530,
+      "sha256": "feda1a23b7b773402fbf54142f77ada7ba256f633c9635405ca8d393dfaa85e0"
+    },
+    {
+      "id": "crimson_moon_over_mountain_peak",
+      "title": "Lua vermelha",
+      "bundled": false,
+      "preview": "crimson_moon_over_mountain_peak.webp",
+      "size": 1710998,
+      "sha256": "54f5ad3295c9a1bcc6006ad28e9263c2261ad857a4efbab38e2caa45b9cba5da"
+    },
+    {
+      "id": "autumn_tree_in_moonlight",
+      "title": "Árvore ao luar",
+      "bundled": false,
+      "preview": "autumn_tree_in_moonlight.webp",
+      "size": 2394417,
+      "sha256": "d6d8d637c8457fdf53b00c98adba72a951ab9a52cc695df1853e58f5df0483c3"
+    },
+    {
+      "id": "black_hole_in_nebula",
+      "title": "Nebulosa",
+      "bundled": false,
+      "preview": "black_hole_in_nebula.webp",
+      "size": 2433161,
+      "sha256": "395418dc9c0cdda1ad31a77cc48f7159bad42b6f170ea5819d334355cfbcbdd3"
+    },
+    {
+      "id": "golden_zenitsu",
+      "title": "Relâmpago dourado",
+      "bundled": false,
+      "preview": "golden_zenitsu.webp",
+      "size": 2784254,
+      "sha256": "9675861503d9ce4b6799e1ec839de03426e91ff4cd289d9c6765af2175d7f6c3"
+    },
+    {
+      "id": "shadow_king_sung_jin_woo",
+      "title": "Rei das sombras",
+      "bundled": false,
+      "preview": "shadow_king_sung_jin_woo.webp",
+      "size": 3024774,
+      "sha256": "f7f4938c677641cc11fddee9034fe6615461129920b0f266bf429523bae703ad"
+    },
+    {
+      "id": "matrix_rain_codes",
+      "title": "Chuva de códigos",
+      "bundled": false,
+      "preview": "matrix_rain_codes.webp",
+      "size": 5422399,
+      "sha256": "a681fa991b13acd5de31b52085627f4de7d2b0406a4ccc5b337bdb8f183f9ec2"
+    },
+    {
+      "id": "black_background_with_goku_dragon_ball_z",
+      "title": "Guerreiro",
+      "bundled": false,
+      "preview": "black_background_with_goku_dragon_ball_z.webp",
+      "size": 10435511,
+      "sha256": "c646319f69d53758273d1f4f46ce541a82aebf23400a2e329e97b6092e3b7de2"
+    }
+  ]
+}
