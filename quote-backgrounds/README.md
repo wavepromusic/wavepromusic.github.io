@@ -1,0 +1,5 @@
+# Fundos para cartões de citações
+
+Imagens originais geradas para o Wave Pro. O catálogo versionado informa identificador, nomes em três idiomas, contraste, tamanho e SHA-256. O app obtém os arquivos PNG deste diretório e valida tamanho e integridade antes de disponibilizá-los. A liberação por publicidade é controlada no dispositivo; os arquivos são públicos e o desbloqueio não constitui proteção de acesso.
+
+Para adicionar fundos sem atualizar o app: publique um PNG vertical de até 5 MB, uma prévia WEBP com o mesmo identificador e acrescente uma entrada em `catalog.json` com nomes em português, espanhol e inglês, contraste `light`, tamanho em bytes e SHA-256 em minúsculas. Use identificadores únicos com letras minúsculas, números e sublinhado. Não reutilize nem remova o arquivo de um identificador antigo: fundos já liberados preservam sua versão e podem precisar ser baixados novamente. O app consulta o catálogo ao abrir o seletor; o limite atual é de 2.000 entradas, incluindo fundos liberados antigos.

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "items": [
+    {"id":"oceano_sereno","title":"Oceano sereno","titleEs":"Océano sereno","titleEn":"Serene ocean","light":false,"size":1763300,"sha256":"ba4023d043ffbd5cb1fad1f5ded313c2cf0749bbc9dceef127ef8fae82627f00"},
+    {"id":"lago_dourado","title":"Lago dourado","titleEs":"Lago dorado","titleEn":"Golden lake","light":false,"size":1795403,"sha256":"5e84518a208aa4d91788e7db5d8a2c017f9a0765072309084c7fd7cbccca9da6"},
+    {"id":"botanico_suave","title":"Botânico suave","titleEs":"Botánico suave","titleEn":"Soft botanical","light":true,"size":2132738,"sha256":"0a4be28eadd184f631098dd29c285d6d4c2cc429b28c7f1ea54b926a2d21de6f"}
+  ]
+}
