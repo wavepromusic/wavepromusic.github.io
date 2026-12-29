@@ -1,8 +1,122 @@
 {
   "version": 1,
   "items": [
-    {"id":"oceano_sereno","title":"Oceano sereno","titleEs":"Océano sereno","titleEn":"Serene ocean","light":false,"size":1763300,"sha256":"ba4023d043ffbd5cb1fad1f5ded313c2cf0749bbc9dceef127ef8fae82627f00"},
-    {"id":"lago_dourado","title":"Lago dourado","titleEs":"Lago dorado","titleEn":"Golden lake","light":false,"size":1795403,"sha256":"5e84518a208aa4d91788e7db5d8a2c017f9a0765072309084c7fd7cbccca9da6"},
-    {"id":"botanico_suave","title":"Botânico suave","titleEs":"Botánico suave","titleEn":"Soft botanical","light":true,"size":2132738,"sha256":"0a4be28eadd184f631098dd29c285d6d4c2cc429b28c7f1ea54b926a2d21de6f"}
+    {
+      "id": "oceano_sereno",
+      "title": "Oceano sereno",
+      "titleEs": "Océano sereno",
+      "titleEn": "Serene ocean",
+      "light": false,
+      "size": 1763300,
+      "sha256": "ba4023d043ffbd5cb1fad1f5ded313c2cf0749bbc9dceef127ef8fae82627f00"
+    },
+    {
+      "id": "lago_dourado",
+      "title": "Lago dourado",
+      "titleEs": "Lago dorado",
+      "titleEn": "Golden lake",
+      "light": false,
+      "size": 1795403,
+      "sha256": "5e84518a208aa4d91788e7db5d8a2c017f9a0765072309084c7fd7cbccca9da6"
+    },
+    {
+      "id": "botanico_suave",
+      "title": "Botânico suave",
+      "titleEs": "Botánico suave",
+      "titleEn": "Soft botanical",
+      "light": true,
+      "size": 2132738,
+      "sha256": "0a4be28eadd184f631098dd29c285d6d4c2cc429b28c7f1ea54b926a2d21de6f"
+    },
+    {
+      "id": "floresta_aurora",
+      "title": "Floresta ao amanhecer",
+      "titleEs": "Bosque al amanecer",
+      "titleEn": "Forest at dawn",
+      "light": false,
+      "size": 2522530,
+      "sha256": "93820915473f39d8be40f7ede28881609a56851f4de90ad251d500c5fd83e91a"
+    },
+    {
+      "id": "lavanda_amanhecer",
+      "title": "Campos de lavanda",
+      "titleEs": "Campos de lavanda",
+      "titleEn": "Lavender fields",
+      "light": true,
+      "size": 2011887,
+      "sha256": "e98f353210129505141c09673f31a3850d95d547f01e45e4265cd4818d3966f2"
+    },
+    {
+      "id": "lago_luar",
+      "title": "Lago ao luar",
+      "titleEs": "Lago a la luz de la luna",
+      "titleEn": "Moonlit lake",
+      "light": false,
+      "size": 1980419,
+      "sha256": "d0c7d738d987e3efc949f9add81783d4093c54c3de56f7bdf92efb4f4d20ba89"
+    },
+    {
+      "id": "dunas_douradas",
+      "title": "Dunas douradas",
+      "titleEs": "Dunas doradas",
+      "titleEn": "Golden dunes",
+      "light": false,
+      "size": 1737812,
+      "sha256": "3b1fc3907e717273b5b70aabcc2b0f6bedf199dad3e7fd145a92195df9543c40"
+    },
+    {
+      "id": "cerejeira_delicada",
+      "title": "Cerejeira delicada",
+      "titleEs": "Cerezo delicado",
+      "titleEn": "Delicate cherry blossom",
+      "light": true,
+      "size": 2191771,
+      "sha256": "7939d53ce08c18938ecd9483935bc02ff72e14a30b14741ddd048e55e1031261"
+    },
+    {
+      "id": "cidade_chuva",
+      "title": "Cidade na chuva",
+      "titleEs": "Ciudad bajo la lluvia",
+      "titleEn": "City in the rain",
+      "light": false,
+      "size": 2392580,
+      "sha256": "7c07117188e5da422e98c01467ad4689aa6d0a1cb350107a0bf58e8d1e84fd00"
+    },
+    {
+      "id": "mar_rosa",
+      "title": "Mar ao amanhecer",
+      "titleEs": "Mar al amanecer",
+      "titleEn": "Sea at sunrise",
+      "light": true,
+      "size": 1642337,
+      "sha256": "24fdbc417124d1dffa5b6c77e72edf2adc89889f2d993d8582b122a94d264c54"
+    },
+    {
+      "id": "folhas_esmeralda",
+      "title": "Folhas de esmeralda",
+      "titleEs": "Hojas esmeralda",
+      "titleEn": "Emerald leaves",
+      "light": false,
+      "size": 1757570,
+      "sha256": "6dc9c47b852288c92b1e36d18336eb844cf20a429b5ff43494796ced8dc8e87c"
+    },
+    {
+      "id": "livro_janela",
+      "title": "Leitura na janela",
+      "titleEs": "Lectura junto a la ventana",
+      "titleEn": "Reading by the window",
+      "light": true,
+      "size": 1927828,
+      "sha256": "7a88a7d7d9f3374eb110c49278b43694211999195d5ee3af6dd37353d6f49f08"
+    },
+    {
+      "id": "formas_azul",
+      "title": "Formas suaves",
+      "titleEs": "Formas suaves",
+      "titleEn": "Soft shapes",
+      "light": true,
+      "size": 2782641,
+      "sha256": "20ae60915c197c16f98633ad29e7c931aefc89a6ae984928677f3a492d2c8c14"
+    }
   ]
 }
